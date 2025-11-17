@@ -1,0 +1,11 @@
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\bin\Debug\LabWork1 (Gruncev).exe.config
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\bin\Debug\LabWork1 (Gruncev).exe
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\bin\Debug\LabWork1 (Gruncev).pdb
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1 (Gruncev).csproj.AssemblyReference.cache
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1 (Gruncev).csproj.SuggestedBindingRedirects.cache
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1__Gruncev_.Form1.resources
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1__Gruncev_.Properties.Resources.resources
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1 (Gruncev).csproj.GenerateResource.cache
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1 (Gruncev).csproj.CoreCompileInputs.cache
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1 (Gruncev).exe
+C:\Users\323\source\repos\LabWork1 (Gruncev)\LabWork1 (Gruncev)\obj\Debug\LabWork1 (Gruncev).pdb
